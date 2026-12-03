@@ -1,0 +1,176 @@
+/* GENERAL PROFILE PAGE */
+
+.profile-page {
+    background: #f4f7fb;
+    min-height: 100vh;
+    color: #1e293b;
+}
+
+/* HERO SECTION */
+
+.profile-hero {
+    background: linear-gradient(135deg, #101c35, #234b80);
+    color: white;
+    padding: 85px 0;
+}
+
+.profile-image-wrapper {
+    display: inline-block;
+    padding: 8px;
+    border: 3px solid rgba(255,255,255,0.5);
+    border-radius: 50%;
+}
+
+.profile-image {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid white;
+}
+
+.profile-label {
+    color: #8ec5ff;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.profile-hero h1 {
+    font-size: 42px;
+    font-weight: 800;
+    margin-top: 15px;
+}
+
+.profile-hero h4 {
+    color: #a9c9ef;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.hero-description {
+    color: #d5e1f0;
+    max-width: 600px;
+    line-height: 1.8;
+}
+
+.profile-btn {
+    padding: 12px 25px;
+    border-radius: 8px;
+    margin-top: 12px;
+    font-weight: 600;
+}
+
+/* CONTENT SECTIONS */
+
+.profile-section {
+    padding-top: 65px;
+}
+
+.section-heading {
+    margin-bottom: 25px;
+}
+
+.section-heading span {
+    color: #2563eb;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    font-size: 28px;
+    font-weight: 750;
+    margin-top: 5px;
+    color: #172554;
+}
+
+.profile-card,
+.info-card {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    border: 1px solid #e5eaf2;
+    box-shadow: 0 5px 20px rgba(15, 23, 42, 0.04);
+}
+
+.profile-card p {
+    line-height: 1.9;
+    color: #64748b;
+    margin: 0;
+}
+
+.info-card {
+    height: 100%;
+    transition: transform 0.2s ease;
+}
+
+.info-card:hover {
+    transform: translateY(-4px);
+}
+
+.info-card span {
+    color: #64748b;
+    font-size: 13px;
+}
+
+.info-card h5 {
+    font-size: 17px;
+    font-weight: 700;
+    margin-top: 8px;
+}
+
+/* SKILLS */
+
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skill-tag {
+    background: #eaf1ff;
+    color: #2455a4;
+    padding: 10px 17px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* FOOTER */
+
+.profile-footer {
+    margin-top: 75px;
+    padding: 25px;
+    text-align: center;
+    background: #101c35;
+    color: #cbd5e1;
+}
+
+.profile-footer p {
+    margin: 0;
+    font-size: 14px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+    .profile-hero {
+        padding: 55px 20px;
+        text-align: center;
+    }
+
+    .profile-hero h1 {
+        font-size: 30px;
+        margin-top: 25px;
+    }
+
+    .profile-image {
+        width: 180px;
+        height: 180px;
+    }
+
+    .profile-section {
+        padding-top: 45px;
+    }
+}

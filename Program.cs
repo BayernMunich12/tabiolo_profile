@@ -19,13 +19,7 @@ app.UseAuthorization();
 
 app.MapStaticAssets();
 app.MapRazorPages()
-
-   .WithStaticAssets();
+ .WithStaticAssets();
    
-   app.MapGet("/", context =>
-{
-    context.Response.Redirect("/Profile");
-    return Task.CompletedTask;
-});
 
 app.Run();

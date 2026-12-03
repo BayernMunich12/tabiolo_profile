@@ -1,16 +1,15 @@
-@page
+
+@page "/"
 @model IndexModel
 @{
-    ViewData["Profile"] = "Profile Page";
+    ViewData["Title"] = "Home Page";
 }
 
-<div class="header">    
-    <h1>STUDENT PROFILE</h1>
-</div>
+<div class="text-center">
+    <h1 class="display-4">Welcome</h1>
+    <p>Learn about <a href="https://aka.ms/aspnetcore">building Web apps with ASP.NET Core</a>.</p>
 
-<div class="profile-picture">
-    <image src="assets/profile.jpg" alt="Profile Picture" width="200" height="200" /></image>
-    <p>Mark Adrian Tabiolo</p>
-</div>
+@section Scripts {
+        <link rel="stylesheet" href="~/css/profile.css" asp-append-version="true" />
 
-
+}
