@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("tabiolo_profile")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7f5e16bee9bddd2938bd2afef8840bab5842e4ba")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+255af3c848636b43f0eb5907b226c52bf2d12e94")]
 [assembly: System.Reflection.AssemblyProductAttribute("tabiolo_profile")]
 [assembly: System.Reflection.AssemblyTitleAttribute("tabiolo_profile")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
